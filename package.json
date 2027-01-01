@@ -1,0 +1,39 @@
+{
+  "name": "kotoshu-docusaurus-plugin",
+  "version": "0.1.0",
+  "description": "Docusaurus plugin that checks docs and blog sources with the Kotoshu CLI at postBuild time and fails the build on findings",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js",
+      "default": "./src/index.js"
+    }
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "docusaurus",
+    "docusaurus-plugin",
+    "kotoshu",
+    "spellcheck",
+    "proofreading",
+    "docs"
+  ],
+  "license": "BSD-2-Clause",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kotoshu/kotoshu-docusaurus.git"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
